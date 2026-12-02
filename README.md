@@ -69,7 +69,7 @@ Validated with an automated **38-test suite** covering critical edge-AI failure 
 ## Quickstart
 
 ```bash
-# 1. Clone the repository
+## 1. Clone the repository
 git clone https://github.com
 cd WhisperVault
 
@@ -89,6 +89,6 @@ pytest -v
 ## Author
 
 **Adhibhu Dhar** — B.Tech in Computer Science, KIIT *(Expected 2027)*  
-* **GitHub:** [github.com/AdhibhuDhar](https://github.com/AdhibhuDhar)  
-* **LinkedIn:** [://linkedin.com](https://://linkedin.com)  
+ **GitHub:** [://github.com](https://://github.com)
+* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
 * **Email:** dhar.adhibhu@gmail.com  
